@@ -15,7 +15,7 @@ class AwsImageHandlerUrlsServices extends Component
 {
 
 
-   // Pulic methods
+   // Public methods
    // --------------------------------------------------------------------------
 
    /**
@@ -29,7 +29,7 @@ class AwsImageHandlerUrlsServices extends Component
     *
     * @return string|null
     */
-   public function buildUrl(Asset $image, int $widthSize = 0, array $transformParams): ?string
+   public function buildUrl(Asset $image, int $widthSize = 0, array $transformParams = []): ?string
    {
       // Get bucket from volume and set requestParams bucket and file key
       $fileSystem = $image->getVolume()->getFs();

@@ -12,7 +12,7 @@ use Twig\TwigFunction;
 class AwsImageHandlerUrlsTwigExtension extends AbstractExtension
 {
 
-   public function getFunctions()
+   public function getFunctions(): array
    {
       return [
          new TwigFunction('imgSrcset', [$this, 'buildSrcSet']),
@@ -35,7 +35,7 @@ class AwsImageHandlerUrlsTwigExtension extends AbstractExtension
    }
 
    /**
-    * imgSrimgUrlcset() Twig Function
+    * imgUrl() Twig Function
     *
     * @param Asset $image
     * @param int $width
